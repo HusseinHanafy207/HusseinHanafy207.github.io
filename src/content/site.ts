@@ -3,8 +3,8 @@ export const site = {
   shortName: "Hussein",
   role: "Senior Computer Engineering student · Purdue & EUI",
   about: [
-    "I'm a senior Computer Engineering student at Purdue University and Egypt University of Informatics (EUI).",
-    "My research interests lie broadly in machine learning, particularly generative models (including LLMs and diffusion models) and reinforcement learning. I'm especially interested in understanding how these models learn and behave, and developing methods to make them more reliable, robust, and generalizable.",
+    "I'm a senior Computer Engineering student at Purdue University and Egypt University of Informatics (EUI). I'm currently conducting undergraduate research with Prof. Xiaoqian Wang at Purdue, investigating reliable communication between LLM agents.",
+    "My research interests lie broadly in machine learning, particularly generative models (including LLMs and diffusion models) and reinforcement learning. I'm especially interested in understanding how models represent, use, and exchange information, and developing methods to make their behavior more reliable, robust, and generalizable.",
   ],
   collaboration:
     "Open to research collaborations and project opportunities — feel free to reach out.",
@@ -13,6 +13,7 @@ export const site = {
     "https://drive.google.com/file/d/1gKqjknm8S_7iZx93dq7scr3lKGIDjk7W/view?usp=sharing",
   github: "https://github.com/HusseinHanafy207",
   linkedin: "https://www.linkedin.com/in/hussein-hanafy",
+  x: "https://x.com/Se7s207",
   scholar: "https://scholar.google.com/citations?user=R9SHviwAAAAJ&hl=en",
   photo: "/me.jpg",
 } as const;
@@ -79,6 +80,14 @@ export const awards = [
 ] as const;
 
 export const experience = [
+  {
+    org: "Purdue University",
+    title: "Undergraduate Researcher",
+    dates: "Oct 2026 – Present",
+    bullets: [
+      "Conducting research with Prof. Xiaoqian Wang on reliable communication between LLM agents through selective KV-cache transfer.",
+    ],
+  },
   {
     org: "Purdue University",
     title: "Undergraduate Teaching Assistant",

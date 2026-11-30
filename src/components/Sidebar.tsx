@@ -34,6 +34,17 @@ function GitHubIcon() {
   );
 }
 
+function XIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className="contact-icon">
+      <path
+        fill="currentColor"
+        d="M18.244 2H21.5l-7.45 8.51L22.5 22h-6.59l-5.16-6.74L5.1 22H1.84l7.97-9.11L1.5 2h6.76l4.66 6.18L18.244 2zm-1.16 18.09h1.83L7.08 3.81H5.12l11.96 16.28z"
+      />
+    </svg>
+  );
+}
+
 export function Sidebar() {
   return (
     <aside className="sidebar">
@@ -75,6 +86,15 @@ export function Sidebar() {
             title="GitHub"
           >
             <GitHubIcon />
+          </a>
+          <a
+            href={site.x}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="X"
+            title="X"
+          >
+            <XIcon />
           </a>
         </div>
         <a
